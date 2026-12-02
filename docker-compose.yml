@@ -6,7 +6,7 @@ services:
       dockerfile: Dockerfile
     container_name: quiz-frontend
     ports:
-      - "8087:8080"
+      - "8087:80"
     depends_on:
       - backend
     networks:
