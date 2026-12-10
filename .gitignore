@@ -162,3 +162,10 @@ vite.config.ts.timestamp-*
 node_modules/
 dist/
 *.log
+reports/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+
